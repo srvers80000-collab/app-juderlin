@@ -1,0 +1,241 @@
+.logo-icon {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-right: 14px;
+}
+
+:root {
+    --bg: #f7faf6;
+    --card: #ffffff;
+    --accent: #16a34a;
+    --accent-600: #13823b;
+    --muted: #6b7280;
+    --text: #0f172a;
+    --radius: 12px;
+    --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+    max-width: 900px;
+    margin: 18px auto;
+    padding: 16px;
+}
+
+.topbar {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.app-logo {
+    color: var(--accent-600);
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.btn-icon, .btn-link {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.view {
+    display: none;
+}
+
+    .view.active {
+        display: block;
+    }
+
+.card {
+    background: var(--card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 18px;
+    margin: 12px 0;
+}
+
+.narrow {
+    max-width: 520px;
+    margin: 12px auto;
+}
+
+h1, h2, h3 {
+    margin: 0 0 8px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: 1px solid #e6eef2;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+    .btn-primary:hover {
+        background: var(--accent-600);
+    }
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--accent-600);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: var(--accent-600);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+@media(min-width:760px) {
+    .services-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+.service-card {
+    background: linear-gradient(180deg,#ffffff,#fbfff9);
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #eef6ee;
+}
+
+    .service-card h3 {
+        margin: 0;
+    }
+
+.service-desc {
+    margin: 8px 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--accent-600);
+}
+
+.bottom-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.inbox-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inbox-item {
+    background: #f8fff8;
+    border-left: 4px solid var(--accent);
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.inbox-actions button {
+    margin-left: 6px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#toast-container {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    z-index: 9999;
+}
+
+.toast {
+    min-width: 220px;
+    background: var(--accent-600);
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all .28s ease;
+}
+
+    .toast.visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+#btn-profile {
+    background: var(--accent); 
+    color: #ffffff;
+    padding: 10px 16px; 
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: background .2s ease, transform .2s ease;
+}
